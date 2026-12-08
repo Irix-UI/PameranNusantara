@@ -1,0 +1,6 @@
+Struktur folder (letakkan semua dalam satu folder, jalankan lewat Live Server / http server, bukan klik ganda):
+  index.html
+  css/style.css
+  js/main.js, js/photos.js
+  assets/models.bin   (model makanan)
+  avatars/            (isi dari avatars_pria.zip, avatars_wanita.zip, avatars_pemandu.zip)
